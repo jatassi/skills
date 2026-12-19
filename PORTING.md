@@ -6,8 +6,8 @@ This repo is poteto's [pstack](https://github.com/cursor/plugins/tree/main/pstac
 
 | Source | Commit | Imported as |
 | --- | --- | --- |
-| `cursor/plugins` `pstack/` | `792440e8a560a4a3f63748cdee70491ecd412982` | commit `22c405b` (verbatim, at `df581122cde17e6e27686b5a448bde23e4ad4318`), then synced |
-| `cursor/plugins` `cursor-team-kit/skills/{deslop,control-cli,control-ui}` and `cursor-team-kit/LICENSE` (as `LICENSE-cursor-team-kit`) | `792440e8a560a4a3f63748cdee70491ecd412982` | commit `98a8f5c` (verbatim, at `df3fb154fb982fb83f649de8646d4af6a0cb16b3`) |
+| `cursor/plugins` `pstack/` | `37a77f767cd0a409a746e00bff005f6a9166d218` | commit `22c405b` (verbatim, at `df581122cde17e6e27686b5a448bde23e4ad4318`), then synced |
+| `cursor/plugins` `cursor-team-kit/skills/{deslop,control-cli,control-ui}` and `cursor-team-kit/LICENSE` (as `LICENSE-cursor-team-kit`) | `37a77f767cd0a409a746e00bff005f6a9166d218` | commit `98a8f5c` (verbatim, at `df3fb154fb982fb83f649de8646d4af6a0cb16b3`) |
 
 ## Syncing upstream
 
